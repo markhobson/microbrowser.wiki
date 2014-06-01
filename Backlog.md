@@ -1,11 +1,11 @@
 ## API
 
-* Exception hierarchy
-* How to deal with server errors
+* Handle server errors uniformly in jsoup & Selenium by introducing an error API to translate responses into exceptions using microdata embedded in error page
+* Make MicrobrowserException abstract
+* Consider moving implementation support classes from API into support module
 
 ## TCK
 
-* Microbrowser.get should take URL
 * Add getLink(s) ITs for multiple rels
 * Add getItem(s) ITs for multiple types
 * Add getProperty ITs for multiple names
