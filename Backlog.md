@@ -6,6 +6,7 @@
 
 ## TCK
 
+* Add invalid URL/404/500 tests for get/follow/submit
 * Add getLink(s) ITs for multiple rels
 * Add getItem(s) ITs for multiple types
 * Add getProperty ITs for multiple names
