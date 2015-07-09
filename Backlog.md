@@ -6,13 +6,14 @@
 
 ## TCK
 
-* Add invalid URL/404/500 tests for get/follow/submit
-* Add getLink(s) ITs for multiple rels
-* Add getItem(s) ITs for multiple types
-* Add getProperty ITs for multiple names
+* Nested item property values
+* itemref
+* Links with multiple rels
+* Items with multiple types
+* Properties with multiple names
+* Duplicated property names 
 * Relative itemid
-* itemref support
-* Deep property values
+* Add invalid URL/404/500 tests for get/follow/submit
 
 ## HATEAOS
 
