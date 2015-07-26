@@ -6,12 +6,12 @@
 
 ## TCK
 
-* Nested item property values
 * itemref
 * Links with multiple rels
 * Items with multiple types
 * Properties with multiple names
-* Duplicated property names 
+* Duplicated property names (getProperties or getValues?)
+* hasProperty if no getProperties
 * Relative itemid
 * Add invalid URL/404/500 tests for get/follow/submit
 
