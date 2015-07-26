@@ -7,6 +7,7 @@
 ## TCK
 
 * Ensure nested properties are not visible from outer item
+* Use hamcrest-compose to build matchers
 * `MicrodataDocument.getItems()`
 * `MicrodataItem.getProperties()`
 * `MicrodataItem.hasProperty`
