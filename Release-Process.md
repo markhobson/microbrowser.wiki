@@ -8,6 +8,4 @@ To release a new version of Microbrowser:
 
         mvn release:perform -Darguments=-Dgpg.passphrase=<passphrase>
 
-1. [Close and release the Nexus staging repository](http://central.sonatype.org/pages/releasing-the-deployment.html)
-
-1. Wait for sync to central (every two hours)
+1. Wait for [Sonatype OSSRH](http://central.sonatype.org/pages/ossrh-guide.html) to sync to central (every ten minutes)
