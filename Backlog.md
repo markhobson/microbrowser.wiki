@@ -6,12 +6,14 @@
 
 ## TCK
 
+* `MicrodataDocument.getItems()`
+* `MicrodataItem.getProperties()`
+* `MicrodataItem.hasProperty`
+* `MicrodataItem.getValues`
 * itemref
 * Links with multiple rels
 * Items with multiple types
 * Properties with multiple names
-* Duplicated property names (getProperties or getValues?)
-* hasProperty if no getProperties
 * Relative itemid
 * Add invalid URL/404/500 tests for get/follow/submit
 
