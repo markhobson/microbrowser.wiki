@@ -6,6 +6,7 @@
 
 ## TCK
 
+* Ensure nested properties are not visible from outer item
 * `MicrodataDocument.getItems()`
 * `MicrodataItem.getProperties()`
 * `MicrodataItem.hasProperty`
