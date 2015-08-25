@@ -20,6 +20,10 @@
 * Relative itemid
 * Add invalid URL/404/500 tests for get/follow/submit
 
+## Testing
+
+* Add `microbrowser-test` module for fake implementations to test with
+
 ## HATEAOS
 
 * Clone cookies on microbrowser state change?
