@@ -20,7 +20,7 @@
 * Relative itemid
 * Add invalid URL/404/500 tests for get/follow/submit
 
-## Testing
+## Test
 
 * Add `microbrowser-test` module for fake implementations to test with
 
