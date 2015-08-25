@@ -2,12 +2,13 @@
 
 * Handle server errors uniformly in jsoup & Selenium by introducing an error API to translate responses into exceptions using microdata embedded in error page
 * Make MicrobrowserException abstract
-* Consider moving implementation support classes from API into support module
+* Consider adding separate form `Parameter` class (allows it to be `Unwrappable`)
 
 ## TCK
 
 * Ensure nested properties are not visible from outer item
-* Use hamcrest-compose to build matchers
+* Use hamcrest-compose or `samePropertyValuesAs` to build matchers
+* Use OkHttp's `MockWebServerRule`
 * `MicrodataDocument.getItems()`
 * `MicrodataItem.getProperties()`
 * `MicrodataItem.hasProperty`
