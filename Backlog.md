@@ -36,6 +36,8 @@
 
 * Support all form control types
 * Support form encodings
+* Don't submit disabled controls
+* Support required attribute
 
 ## Test
 
