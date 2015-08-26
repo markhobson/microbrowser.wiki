@@ -9,17 +9,33 @@
 * Ensure nested properties are not visible from outer item
 * Use hamcrest-compose or `samePropertyValuesAs` to build matchers
 * Use OkHttp's `MockWebServerRule`
+
+### Document
+
 * `MicrodataDocument.getItems()`
+
+### Item
+
+* Relative itemid
 * `MicrodataItem.getProperties()`
 * `MicrodataItem.hasProperty`
 * `MicrodataItem.getValues`
 * itemref
-* Links with multiple rels
 * Items with multiple types
+
+### Property
+
 * Properties with multiple names
-* Relative itemid
+
+### Link
+
+* Links with multiple rels
 * Add invalid URL/404/500 tests for get/follow/submit
+
+### Form
+
 * Support all form control types
+* Support form encodings
 
 ## Test
 
