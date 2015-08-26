@@ -19,6 +19,7 @@
 * Properties with multiple names
 * Relative itemid
 * Add invalid URL/404/500 tests for get/follow/submit
+* Support all form control types
 
 ## Test
 
