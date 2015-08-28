@@ -35,6 +35,7 @@
 ### Form
 
 * Support all form control types
+* Support overloaded form control names
 * Support form encodings
 * Don't submit disabled controls
 * Support required attribute
