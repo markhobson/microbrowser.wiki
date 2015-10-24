@@ -2,7 +2,7 @@
 
 * Handle server errors uniformly in jsoup & Selenium by introducing an error API to translate responses into exceptions using microdata embedded in error page
 * Make MicrobrowserException abstract
-* Consider adding separate form `Parameter` class (allows it to be `Unwrappable`)
+* Allow implementation elements to be wrapped (to complement `unwrap`)
 
 ## TCK
 
@@ -39,6 +39,12 @@
 * Support form encodings
 * Don't submit disabled controls
 * Support required attribute
+* Support auto-submit forms (need to return refreshed document)
+* Support Bootstrap-style control markup with overlaid label (Chrome cannot click invisible control)
+
+## Selenium
+
+* `SeleniumMicrodataDocument` should work from the root `WebElement` rather than `WebDriver` to enforce stale elements
 
 ## Test
 
