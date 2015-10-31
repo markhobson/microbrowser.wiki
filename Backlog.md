@@ -7,7 +7,6 @@
 ## TCK
 
 * Ensure nested properties are not visible from outer item
-* Use hamcrest-compose or `samePropertyValuesAs` to build matchers
 * Use OkHttp's `MockWebServerRule`
 
 ### Document
