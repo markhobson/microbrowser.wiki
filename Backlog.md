@@ -7,7 +7,6 @@
 ## TCK
 
 * Ensure nested properties are not visible from outer item
-* Use OkHttp's `MockWebServerRule`
 
 ### Document
 
